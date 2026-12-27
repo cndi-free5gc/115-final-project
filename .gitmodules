@@ -1,0 +1,4 @@
+[submodule "group03"]
+	path = group03
+	url = https://github.com/leeexperience/free5gc-framed-routing.git
+	branch = submission/group03
