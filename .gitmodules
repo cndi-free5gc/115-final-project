@@ -1,0 +1,3 @@
+[submodule "group01"]
+	path = group01
+	url = https://github.com/ian090898/free5gc-db-final-project.git
