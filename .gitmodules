@@ -1,0 +1,3 @@
+[submodule "group04"]
+	path = group04
+	url = https://github.com/linchfan/free5GC-URSP-final.git
